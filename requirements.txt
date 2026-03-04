@@ -1,0 +1,6 @@
+opencv-contrib-python
+mediapipe
+pillow
+numpy
+rawpy
+pyinstaller
